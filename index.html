@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VPS School — Begusarai, Bihar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0b6e4f;
+      --accent:#ffb400;
+      --muted:#6b7280;
+      --bg:#f7fbf9;
+      --card:#ffffff;
+      font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:#0f172a}
+    header{background:linear-gradient(90deg,var(--primary),#0b9270);color:#fff;padding:18px 24px;position:sticky;top:0;z-index:10}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:62px;height:62px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.12);font-weight:800}
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.95);margin-left:16px;text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:56px 0}
+    .hero .left h1{font-size:36px;margin:0 0 12px}
+    .hero p{color:var(--muted);line-height:1.6}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(11,17,23,0.06)}
+    .quick{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .quick a{flex:1 1 140px;padding:12px;border-radius:10px;text-align:center;text-decoration:none;color:var(--primary);background:linear-gradient(180deg,#f6fff8,#ffffff)}
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{flex:1;background:linear-gradient(180deg,#fff,#f8fffb);padding:14px;border-radius:10px;text-align:center}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+    .classes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+    .class{background:linear-gradient(180deg,#fff,#fcfffb);padding:10px;border-radius:8px;text-align:center;font-weight:700}
+    .gallery{display:flex;gap:10px;flex-wrap:wrap}
+    .gallery img{width:calc(50% - 5px);border-radius:8px}
+    footer{padding:28px 0;color:var(--muted)}
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #e6e9ee}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--primary);color:#fff;text-decoration:none;font-weight:700}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.gallery img{width:100%}.classes{grid-template-columns:repeat(3,1fr)}nav{display:none}}
+    @media (max-width:520px){.classes{grid-template-columns:repeat(2,1fr)}header{padding:12px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;gap:18px">
+      <div class="brand">
+        <div class="logo">VPS</div>
+        <div>
+          <div style="font-weight:800">VPS School</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.9)">Begusarai, Bihar</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="left">
+        <h1>Welcome to VPS School</h1>
+        <p>VPS School, Begusarai — quality education from Class 1 to Class 10 with caring teachers, disciplined environment and activities that build character and confidence.</p>
+        <div class="quick">
+          <a href="#admissions">Admissions Open</a>
+          <a href="#about">Our Curriculum</a>
+          <a href="#contact">Contact School</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div style="font-size:20px;font-weight:800">1 - 10</div>
+            <div style="font-size:12px;color:var(--muted)">Classes</div>
+          </div>
+          <div class="stat">
+            <div style="font-size:20px;font-weight:800">30+</div>
+            <div style="font-size:12px;color:var(--muted)">Experienced Teachers</div>
+          </div>
+          <div class="stat">
+            <div style="font-size:20px;font-weight:800">500+</div>
+            <div style="font-size:12px;color:var(--muted)">Students</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin:0 0 8px">School Details</h3>
+        <p style="margin:0 0 12px;color:var(--muted)"><strong>Address:</strong> Kalyan Kendra Township, Begusarai, Bihar</p>
+        <p style="margin:0 0 18px;color:var(--muted)"><strong>Contact:</strong> +91 91234 56789</p>
+        <a class="btn" href="#admissions">Apply Now</a>
+      </aside>
+    </section>
+
+    <section id="about" class="card" style="margin-top:18px">
+      <div class="about">
+        <div>
+          <h2>About VPS School</h2>
+          <p>VPS School is dedicated to providing a strong foundation for young learners. We follow a student-centered approach and emphasize core subjects, creative arts, sports and moral values. Our aim is to prepare students for higher studies and life.</p>
+
+          <h3>Highlights</h3>
+          <ul>
+            <li>Qualified & caring teachers</li>
+            <li>Modern classrooms and learning aids</li>
+            <li>Sports, arts & cultural activities</li>
+            <li>Regular parent-teacher interactions</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Classes (1 — 10)</h3>
+          <div class="classes">
+            <div class="class">Class 1</div>
+            <div class="class">Class 2</div>
+            <div class="class">Class 3</div>
+            <div class="class">Class 4</div>
+            <div class="class">Class 5</div>
+            <div class="class">Class 6</div>
+            <div class="class">Class 7</div>
+            <div class="class">Class 8</div>
+            <div class="class">Class 9</div>
+            <div class="class">Class 10</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" style="margin-top:18px">
+      <div class="card">
+        <h2>Admissions</h2>
+        <p>Admission process for new students is simple. Please fill the form or visit the school office at the address given below. Required documents: birth certificate, previous school record (if any), passport-size photo.</p>
+        <h4>Fee Structure (Indicative)</h4>
+        <table style="width:100%;border-collapse:collapse;margin-top:8px">
+          <tr style="background:#fafdfb"><th style="text-align:left;padding:8px;border-bottom:1px solid #eef3ee">Class</th><th style="text-align:left;padding:8px;border-bottom:1px solid #eef3ee">Annual Fee</th></tr>
+          <tr><td style="padding:8px;border-bottom:1px solid #f1f6f2">1 — 5</td><td style="padding:8px;border-bottom:1px solid #f1f6f2">₹ 8,000</td></tr>
+          <tr><td style="padding:8px;border-bottom:1px solid #f1f6f2">6 — 8</td><td style="padding:8px;border-bottom:1px solid #f1f6f2">₹ 10,000</td></tr>
+          <tr><td style="padding:8px">9 — 10</td><td style="padding:8px">₹ 12,000</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="gallery" style="margin-top:18px">
+      <div class="card">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Students">
+          <img src="https://images.unsplash.com/photo-1558021212-51b6f8d7b1d9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Classroom">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Playground">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Library">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <div class="card contact-form">
+        <h2>Contact Us</h2>
+        <p><strong>Address:</strong> Kalyan Kendra Township, Begusarai, Bihar</p>
+        <p><strong>Phone:</strong> +91 91234 56789</p>
+        <form onsubmit="event.preventDefault();alert('Thank you! form submission is demo only.');">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name" required>
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required>
+          <label>Message</label>
+          <textarea rows="4" placeholder="Your message..." required></textarea>
+          <div style="margin-top:12px"><button class="btn" type="submit">Send Message</button></div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>VPS School</strong>
+        <div style="font-size:13px;color:var(--muted)">Kalyan Kendra Township, Begusarai, Bihar</div>
+      </div>
+      <div style="color:var(--muted)">© VPS School • All rights reserved</div>
+    </div>
+  </footer>
+
+</body>
+</html>
